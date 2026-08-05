@@ -14,7 +14,8 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Alex+Brush&family=Instrument+Serif:ital@0;1&family=Inter:wght@300;400;500&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Syne:wght@400;600;800&display=swap" rel="stylesheet">
-   <link rel="icon" type="image/png" href="favicon.png?v=1">
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Outfit:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="icon" type="image/png" href="favicon.png?v=1">
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -79,27 +80,75 @@
             </div>
         </section>
 
-        <!-- Seamless Infinite Marquee -->
-        <div class="marquee-container fade-up">
-            <div class="marquee-track">
-                <div class="marquee-content">
-                    <span>PRODUCT DESIGN &bull; BRAND IDENTITY &bull; UI/UX &bull; ART DIRECTION &bull; PRODUCT DESIGN &bull; BRAND IDENTITY &bull; UI/UX &bull; ART DIRECTION &bull;</span>
-                </div>
-                <div class="marquee-content">
-                    <span>PRODUCT DESIGN &bull; BRAND IDENTITY &bull; UI/UX &bull; ART DIRECTION &bull; PRODUCT DESIGN &bull; BRAND IDENTITY &bull; UI/UX &bull; ART DIRECTION &bull;</span>
-                </div>
-            </div>
-        </div>
+<!-- Infinite Marquee Section -->
+<div class="marquee-wrapper">
+    <div class="marquee-track">
+        <span class="marquee-text">
+            PRODUCT DESIGN &nbsp; ■ &nbsp; BRAND IDENTITY &nbsp; ■ &nbsp; UI/UX &nbsp; ■ &nbsp; ART DIRECTION &nbsp; ■ &nbsp; PRODUCT DESIGN &nbsp; ■ &nbsp; BRAND IDENTITY &nbsp; ■ &nbsp; UI/UX &nbsp; ■ &nbsp; ART DIRECTION &nbsp; ■ &nbsp;
+        </span>
+        <span class="marquee-text">
+            PRODUCT DESIGN &nbsp; ■ &nbsp; BRAND IDENTITY &nbsp; ■ &nbsp; UI/UX &nbsp; ■ &nbsp; ART DIRECTION &nbsp; ■ &nbsp; PRODUCT DESIGN &nbsp; ■ &nbsp; BRAND IDENTITY &nbsp; ■ &nbsp; UI/UX &nbsp; ■ &nbsp; ART DIRECTION &nbsp; ■ &nbsp;
+        </span>
+    </div>
+</div>
 
-        <!-- About Section -->
+
+
+<!-- About Section (Fixed Alignment) -->
         <section id="about" class="about section-padding">
-            <h2 class="massive-text reveal-text"><span>Aesthetics, Structure</span></h2>
-            <h2 class="massive-text reveal-text"><span>& Technology.</span></h2>
-            <div class="about-content fade-up">
-                <p class="large-p">I create interpretations of the world through aesthetics, structure, and high-end technology.</p>
-                <p class="small-p">I offer philosophical outputs that work not on empathy, but on the very structure of cognition. Elevating brands to their highest visual potential.</p>
-            </div>
+            <table width="100%" cellpadding="0" cellspacing="0" border="0" class="about-table">
+                <tr>
+                    <!-- Left Column: The Massive Heading -->
+                    <td width="40%" valign="top" class="about-left-col fade-up">
+                        <h2 class="massive-text" style="margin-top: 0; left: 0;"><span>About Me</span></h2>
+                    </td>
+                    
+                    <!-- Right Column: The Indented Content -->
+                    <td width="60%" valign="top" class="about-right-col fade-up" style="padding-top: 1.5rem;">
+                        <p class="large-p">Hi, I'm Amlan Dev, a passionate designer specializing in graphics and product design.</p>
+                        
+                        <br>
+                        
+                        <p class="small-p">I love turning ideas into visually striking and functional designs that connect with people and brands. My work blends creativity with precision, ensuring every project feels modern, purposeful, and impactful.</p>
+                        
+                        <br>
+                        
+                        <p class="small-p">With a strong focus on detail and user experience, I aim to craft designs that not only look stunning but also tell a meaningful story.</p>
+                    </td>
+                </tr>
+            </table>
         </section>
+
+
+
+<!-- Skills / Capabilities Section -->
+        <section id="skills" class="skills section-padding">
+            <div class="skills-header fade-up">
+                <p>My Skills</p>
+            </div>
+            
+            <table width="100%" cellpadding="0" cellspacing="0" border="0" class="skills-table">
+                <!-- Switched to CSS variables (--delay) for foolproof table animations -->
+                <tr class="skill-row hover-target skill-reveal" style="--delay: 0s;">
+                    <td width="45%" valign="middle" class="skill-category">Product & UX Design</td>
+                    <td width="55%" valign="middle" class="skill-list">Figma, Advanced Prototyping, Cognitive UX Principles, Wireframing, User Flow Architecture</td>
+                </tr>
+                <tr class="skill-row hover-target skill-reveal" style="--delay: 0.15s;">
+                    <td width="45%" valign="middle" class="skill-category">Visual Identity</td>
+                    <td width="55%" valign="middle" class="skill-list">Adobe Creative Suite, Typography, Brand Systems, Logo Conceptualization, Color Theory</td>
+                </tr>
+                <tr class="skill-row hover-target skill-reveal" style="--delay: 0.3s;">
+                    <td width="45%" valign="middle" class="skill-category">Art Direction</td>
+                    <td width="55%" valign="middle" class="skill-list">Editorial Layouts, Concept Development, 3D Rendering, Visual Storytelling, Campaign Strategy</td>
+                </tr>
+                <tr class="skill-row hover-target skill-reveal" style="--delay: 0.45s;">
+                    <td width="45%" valign="middle" class="skill-category">Web & Interaction</td>
+                    <td width="55%" valign="middle" class="skill-list">UI Animation, High-Fidelity Mockups, Design Systems, Mobile-First Structuring</td>
+                </tr>
+            </table>
+        </section>
+
+
 
         <section id="works" class="works section-padding">
             <div class="works-header fade-up">
@@ -108,46 +157,58 @@
                 <tr>
                     <td width="50%" valign="top" class="project-cell hover-target">
                         <div class="img-wrapper">
-                            <img src="https://images.unsplash.com/photo-1600132806370-bf17e65e942f?q=80&w=1000&auto=format&fit=crop" alt="Digital Productivity UI" class="parallax-img">
+                            <img src="https://media.wallpics.app/thumbnails/2026/07/08/f8si0x6jziKq8OGYWcmk0RtHNaeDCeZeywVhGb0m_8WJh.webp" alt="Digital Productivity UI" class="parallax-img">
                         </div>
                         <div class="work-meta">
                             <p class="work-category">UI/UX Design &bull; 2024</p>
-                            <h3 class="work-title">Lumina Workspace</h3>
+                            <h3 class="work-title">Cat Group Limited</h3>
                             <p class="work-desc">A seamless digital productivity suite designed to optimize modern workflows through cognitive design principles.</p>
+                        <a href="YOUR_CANVA_LINK_HERE" target="_blank" class="view-project-btn hover-target">
+    View Canva Prototype <span class="arrow">↗</span>
+</a>
                         </div>
                     </td>
                     
                     <td width="50%" valign="top" class="project-cell hover-target" style="padding-top: 8%;">
                         <div class="img-wrapper">
-                            <img src="https://images.unsplash.com/photo-1611162617474-5b21e879e113?q=80&w=1000&auto=format&fit=crop" alt="Brand Identity Redesign" class="parallax-img">
+                            <img src="https://media.wallpics.app/thumbnails/2026/07/15/v3nAKZboCFRynh9x3WYieLl0EypQDiS6FkSbJ3Za_thumbnail_qXeO.jpg" alt="Brand Identity Redesign" class="parallax-img">
                         </div>
                         <div class="work-meta">
                             <p class="work-category">Brand Identity &bull; 2023</p>
-                            <h3 class="work-title">Aura Cosmetics</h3>
+                            <h3 class="work-title">Wasaaaupppp</h3>
                             <p class="work-desc">Comprehensive visual identity overhaul focusing on organic textures, minimalist typography, and premium packaging.</p>
+                       <a href="YOUR_CANVA_LINK_HERE" target="_blank" class="view-project-btn hover-target">
+    View Canva Prototype <span class="arrow">↗</span>
+</a>
                         </div>
                     </td>
                 </tr>
                 <tr>
                     <td width="50%" valign="top" class="project-cell hover-target">
                         <div class="img-wrapper">
-                            <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?q=80&w=1000&auto=format&fit=crop" alt="Fintech Dashboard" class="parallax-img">
+                            <img src="https://media.wallpics.app/thumbnails/2026/07/16/J4U4hHZXJwN0YLyzOrsJAL8hUAJqOkpzPzQCPLLQ_6fje.webp" alt="Fintech Dashboard" class="parallax-img">
                         </div>
                         <div class="work-meta">
                             <p class="work-category">Product Design &bull; 2023</p>
-                            <h3 class="work-title">Nexus Fintech App</h3>
+                            <h3 class="work-title">Who's the GOAT?</h3>
                             <p class="work-desc">An institutional-grade financial dashboard bridging the gap between complex analytics and everyday user accessibility.</p>
+                       <a href="YOUR_CANVA_LINK_HERE" target="_blank" class="view-project-btn hover-target">
+    View Canva Prototype <span class="arrow">↗</span>
+</a>
                         </div>
                     </td>
                     
                     <td width="50%" valign="top" class="project-cell hover-target" style="padding-top: 8%;">
                         <div class="img-wrapper">
-                            <img src="https://images.unsplash.com/photo-1541560052-77ec1bbc09f7?q=80&w=1000&auto=format&fit=crop" alt="Editorial Web Platform" class="parallax-img">
+                            <img src="https://media.wallpics.app/thumbnails/2026/07/21/cqY1HFIT1nhc6J4012pMKwqcFbI43QtDzhyKpSqq_H3LL.webp" alt="Editorial Web Platform" class="parallax-img">
                         </div>
                         <div class="work-meta">
                             <p class="work-category">Art Direction &bull; 2024</p>
-                            <h3 class="work-title">Vogue Editorial</h3>
+                            <h3 class="work-title">BMW M4</h3>
                             <p class="work-desc">A digital editorial experience combining avant-garde layout techniques with smooth, high-performance interactions.</p>
+                        <a href="YOUR_CANVA_LINK_HERE" target="_blank" class="view-project-btn hover-target">
+    View Canva Prototype <span class="arrow">↗</span>
+</a>
                         </div>
                     </td>
                 </tr>
