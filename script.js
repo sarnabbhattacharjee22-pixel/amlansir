@@ -46,14 +46,26 @@ document.addEventListener("DOMContentLoaded", () => {
     }
     animateFollower();
 
-    hoverTargets.forEach(target => {
+hoverTargets.forEach(target => {
         target.addEventListener('mouseenter', () => {
             if (cursor) cursor.classList.add('hover');
             if (follower) follower.classList.add('hover');
+            if (target.classList.contains('project-cell')) {
+                if (cursor) cursor.classList.add('no-blend');
+                if (follower) follower.classList.add('no-blend');
+            }
         });
+        
         target.addEventListener('mouseleave', () => {
             if (cursor) cursor.classList.remove('hover');
             if (follower) follower.classList.remove('hover');
+            
+            // THE FIX: Remove the class when leaving the project
+            if (target.classList.contains('project-cell')) {
+                if (cursor) cursor.classList.remove('no-blend');
+                if (follower) follower.classList.remove('no-blend');
+            }
+            
             target.style.transform = `translate(0px, 0px)`;
         });
     });
@@ -124,8 +136,9 @@ document.addEventListener("DOMContentLoaded", () => {
         });
     }
 
-    // 5. Scroll Reveal Animations
-    const revealElements = document.querySelectorAll('.reveal-text, .fade-up');
+// 5. Scroll Reveal Animations
+    // Added .skill-reveal to the list of elements the observer tracks!
+    const revealElements = document.querySelectorAll('.reveal-text, .fade-up, .skill-reveal');
 
     const scrollObserver = new IntersectionObserver((entries) => {
         entries.forEach((entry) => {
@@ -135,15 +148,9 @@ document.addEventListener("DOMContentLoaded", () => {
                 entry.target.classList.remove('active');
             }
         });
-    }, { threshold: 0.15, rootMargin: "0px 0px -10% 0px" });
+    }, { threshold: 0.02, rootMargin: "0px 0px -5% 0px" });
 
     revealElements.forEach(el => scrollObserver.observe(el));
-
-    function initHeroAnimations() {
-        document.querySelectorAll('#home .reveal-text, #home .fade-up').forEach((el, index) => {
-            setTimeout(() => el.classList.add('active'), index * 150); 
-        });
-    }
 
     // 6. Security Locks: Anti-Inspect & Anti-Right-Click
     document.addEventListener('contextmenu', (e) => e.preventDefault());
