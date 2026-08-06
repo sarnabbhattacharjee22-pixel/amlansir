@@ -974,4 +974,7 @@ button.tw:active {
     * {
         cursor: auto !important; 
     }
+        .preloader-video {
+        object-position: 70% center; 
+    }
 }
