@@ -963,3 +963,15 @@ button.tw:active {
 .view-project-btn:hover .arrow {
     transform: translate(4px, -4px); /* Sleek diagonal movement */
 }
+
+
+/* --- DISABLE CUSTOM CURSOR ON MOBILE & TOUCH DEVICES --- */
+@media (max-width: 768px) {
+    .cursor, 
+    .cursor-follower {
+        display: none !important; 
+    }
+    * {
+        cursor: auto !important; 
+    }
+}
